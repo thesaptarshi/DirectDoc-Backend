@@ -11,7 +11,7 @@ import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/patient")
-@CrossOrigin(origins = "http://localhost:5176")
+//@CrossOrigin(origins = "http://localhost:5176")
 public class PatientController {
 
     public record Doctor(String doctorId, String fullName, String specialty, Integer experience,

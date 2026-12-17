@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/doctor")
-@CrossOrigin(origins = "http://localhost:5175")
+//@CrossOrigin(origins = "http://localhost:5175")
 public class AppointmentController {
 
     public record Item(Long id, String patientName, String patientPhone, String reason, LocalDateTime requestedAt,
